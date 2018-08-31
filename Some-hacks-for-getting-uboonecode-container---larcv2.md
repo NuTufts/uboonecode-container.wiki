@@ -12,5 +12,5 @@ Next, make the following edits to `product_deps`
 
 * comment out `larcv2`
 
-### run `mrbsetenv` (, unset some missing products, and iterate)
+### run `mrbsetenv` (then unset some missing products, and iterate)
 
